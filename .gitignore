@@ -1,0 +1,5 @@
+/node_modules
+/mail.js
+/test.js
+.env
+/sms.js
